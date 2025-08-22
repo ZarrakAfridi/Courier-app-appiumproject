@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="NokNok Courier App" verbose="2">
+    <!-- Listeners for Extent Reports -->
+
+    <listeners>
+        <listener class-name="com.qa.utils.Extent.TestListener"/>
+        <listener class-name="com.qa.utils.ExcelTestListener"/>
+    </listeners>
+    <test name="Courier App Tests">
+        <classes>
+            <class name="com.qa.tests.LoginTests"/>
+            <class name="com.qa.tests.CourierTests"/>
+        </classes>
+    </test>
+</suite>
